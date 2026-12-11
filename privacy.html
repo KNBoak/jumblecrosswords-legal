@@ -23,20 +23,21 @@
 <tr><td><strong>Words you play</strong></td><td>Only when you fill a grid with words that aren't the answer we had in mind.</td><td>To check whether your words fit the category. The words and the category are sent to <strong>Anthropic's Claude</strong> AI service to check them. Nothing that identifies you is sent with them. The verdict is saved for that word and category, not linked to you, so it doesn't need checking again.</td></tr>
 <tr><td><strong>Purchase records</strong></td><td>When you buy something in the app: the product and Google Play's purchase token.</td><td>To confirm the purchase is genuine and make sure it's only granted once.</td></tr>
 <tr><td><strong>Notification token and time zone</strong></td><td>If you allow notifications: a token from Google's Firebase Cloud Messaging and your phone's time zone.</td><td>To tell you when the day's puzzles are ready, when your streak is about to end and when you've won a prize, at a sensible local time. Google delivers these messages. You can turn each kind off in Settings.</td></tr>
+<tr><td><strong>Crash reports</strong></td><td>If the app crashes, unless you turn off <strong>Settings → Share crash reports</strong>.</td><td>To find and fix bugs. A report contains the error and where it happened in the app, the app version, phone model, Android version and a random installation ID. Collected by <strong>Firebase Crashlytics</strong> (Google). It doesn't include your name, email or leaderboard name.</td></tr>
 <tr><td><strong>Email address and name</strong></td><td>Only if you choose "Sign in with Google".</td><td>To link your progress to your Google account so it can move to a new device, and to set your leaderboard name.</td></tr>
 </table>
 
-<p>We don't collect your location, contacts, photos, messages or any other content on your device. The app doesn't use analytics or crash-reporting services.</p>
+<p>We don't collect your location, contacts, photos, messages or any other content on your device. The app doesn't use analytics services. Crash reports can be turned off at any time in Settings.</p>
 
 <h2>Advertising</h2>
 <p>Jumble Crosswords shows ads using <strong>Google AdMob</strong>: a full-screen ad from time to time between puzzles (not if you've bought Remove ads), and an optional ad you can choose to watch in the shop for coins. To show and measure ads, AdMob collects information from your device directly, including your device's <strong>advertising ID</strong>, an <strong>approximate location</strong> based on your IP address, and <strong>how you interact with ads</strong>. This is handled under <a href="https://policies.google.com/technologies/partner-sites">Google's policies</a>. You can reset or delete your advertising ID in your device's settings (Settings → Privacy → Ads, or Google → Ads).</p>
 
 <h2>How it's stored and shared</h2>
 <p>Your information is sent over an encrypted connection (HTTPS) and stored by <strong>Supabase</strong>, the service that runs Jumble Crosswords's servers. Supabase handles it only to provide the service for us. If you sign in with Google, Google handles that sign-in under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, and purchases are handled by Google Play.</p>
-<p>We don't sell your information. Apart from what Google AdMob collects to show ads, the notification token Google's Firebase Cloud Messaging uses to deliver notifications, and the words sent to Anthropic for checking (described above), we don't share it with anyone, except where the law requires it.</p>
+<p>We don't sell your information. Apart from what Google AdMob collects to show ads, the notification token Google's Firebase Cloud Messaging uses to deliver notifications, crash reports processed for us by Firebase Crashlytics, and the words sent to Anthropic for checking (described above), we don't share it with anyone, except where the law requires it.</p>
 
 <h2>How long we keep it</h2>
-<p>We keep your account and game data until you delete your account. When you delete it, we remove it from our servers straight away.</p>
+<p>We keep your account and game data until you delete your account. When you delete it, we remove it from our servers straight away. Crash reports are kept by Firebase Crashlytics for 90 days, after which they're deleted automatically.</p>
 
 <h2>Deleting your account and data</h2>
 <p>In the app, go to <strong>Settings → Delete account and data</strong>. This permanently deletes your account, progress, coins, leaderboard name and times, friends, notification token and purchase records from our server and from your device.</p>
